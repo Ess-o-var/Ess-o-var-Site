@@ -1,0 +1,17 @@
+.dark-theme {
+  --bg-page: url("./assets/decoration/bg.png") local center/cover no-repeat;
+
+  --bg-topbar: #14171d;
+  --bg-navigation: #22252b;
+  --bg-about-me: color-mix(var(--c-dark), transparent 55%);
+  --bg-project-title: #0b0c0f;
+  --bg-project: color-mix(var(--c-dark), transparent 30%);
+  --bg-btn-01: #000000b2;
+  --bg-btn-02: #00000049;
+
+  --h1-color: var(--c-light-02);
+  --h2-color: var(--c-light-02);
+  --h3-color: var(--c-mid);
+
+  --text-color: var(--c-light-01);
+}
