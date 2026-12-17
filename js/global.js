@@ -192,6 +192,4 @@ window.onload = () => {
   for (dropdown of document.querySelectorAll(".heading-3--dropdown")) {
     dropdown.tabIndex = 0;
   }
-  
-  id("documentBody").animate([{opacity: 0}, {opacity: 1}], {duration: 850});
 }
