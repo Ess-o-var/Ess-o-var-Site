@@ -1,18 +1,14 @@
 const id = (id) => document.getElementById(id);
 const idQuery = (id, selector) => document.getElementById(id).querySelector(selector);
 const idQueryAll = (id, selector) => document.getElementById(id).querySelectorAll(selector);
-const isLandscape = (width, height) => width > height ? true : false;
 
 const scrollAmount = 125;
 
-const landscape = window.matchMedia("(min-aspect-ratio: 1/1)");
-const portrait = window.matchMedia("(max-aspect-ratio: 1/1)");
 const headings = idQueryAll("mainContent", ".heading-2");
 const artworks = idQueryAll("mainContent", ".btn--art");
 const viewerBtns = [id("nextImg"), id("prevImg")];
 let navigationLinks;
 
-let isTabfocus = false;
 let targArt;
 let targGroup;
 let targIndex;
@@ -173,6 +169,7 @@ for(let i = 0; i < headings.length; i++) {
   let title = headings[i].textContent;
   headings[i].id = title;
 
+  // make this junk better later
   if(i === 0) {
     idQuery("navigation", "ol").innerHTML += `
     <li><a href="#About" class="link navigation__link">About</a></li>
@@ -191,6 +188,9 @@ for(let i = 0; i < headings.length; i++) {
 window.onload = () => {
   for (img of document.querySelectorAll("img")) {
     img.draggable = false;
+  }
+  for (dropdown of document.querySelectorAll(".heading-3--dropdown")) {
+    dropdown.tabIndex = 0;
   }
   
   id("documentBody").animate([{opacity: 0}, {opacity: 1}], {duration: 850});

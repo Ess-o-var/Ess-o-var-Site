@@ -29,13 +29,13 @@
   --c-accent-01: #e47316;
   --c-accent-02: #e7ba3d;
   --c-accent-03: #2f805e;
-  --c-accent-04: #dfe791;
+  --c-accent-04: #d4dd82;
   --c-accent-05: #5c6e31;
   --c-dark: #09090a;
   --c-mid: #d8cfb5;
   --c-light-01: #eceae5;
   --c-light-02: #fffdf6;
-  --c-markup: #aacfa9;
+  --c-markup: #b4d1b8;
   --c-open: #52a747;
   --c-queue: #ccb13b;
   --c-closed: #ce3b28;
@@ -201,7 +201,7 @@
 .topbar__link {
   color: var(--c-accent-01);
   text-underline-offset: var(--padding-xsmall);
-  text-decoration-color: var(--c-accent-02);
+  text-decoration-color: var(--c-markup);
 }
 
 .navigation {
