@@ -1,11 +1,11 @@
 /* i'm so fucking tired */
 @font-face {
   font-family: "Cinzel";
-  src: url("./assets/fonts/Cinzel-VariableFont_wght.ttf");
+  src: url("../assets/fonts/Cinzel-VariableFont_wght.ttf");
 }
 @font-face {
   font-family: "Varta";
-  src: url("./assets/fonts/Varta-VariableFont_wght.ttf");
+  src: url("../assets/fonts/Varta-VariableFont_wght.ttf");
 }
 
 /*
@@ -26,16 +26,16 @@
     #COLOUR
   =================================
   */
-  --c-accent-01: #db6b10;
-  --c-accent-02: #ebbe43;
+  --c-accent-01: #e47316;
+  --c-accent-02: #e7ba3d;
   --c-accent-03: #2f805e;
   --c-accent-04: #dfe791;
-  --c-accent-05: #586834;
+  --c-accent-05: #5c6e31;
   --c-dark: #09090a;
   --c-mid: #d8cfb5;
   --c-light-01: #eceae5;
   --c-light-02: #fffdf6;
-  --c-markup: #b8c1da;
+  --c-markup: #aacfa9;
   --c-open: #52a747;
   --c-queue: #ccb13b;
   --c-closed: #ce3b28;
@@ -44,10 +44,10 @@
   --transparent-02: #0000002d;
 
   --bg-btn-active: color-mix(var(--transparent-02), var(--c-accent-01) 25%);
-  --bg-divider: url("./assets/decoration/essovar_divider.png") center/contain repeat-x;
-  --bg-side-decor: var(--transparent-01) url("./assets/decoration/essovar_sides.png") center/85% repeat-y;
-  --bg-frame-fancy: url("./assets/decoration/essovar_frame_fancy.png") repeat-x;
-  --bg-frame-basic: url("./assets/decoration/essovar_frame_basic.png") repeat-x;
+  --bg-divider: url("../assets/decoration/essovar_divider.png") center/contain repeat-x;
+  --bg-side-decor: var(--transparent-01) url("../assets/decoration/essovar_sides.png") center/85% repeat-y;
+  --bg-frame-fancy: url("../assets/decoration/essovar_frame_fancy.png") repeat-x;
+  --bg-frame-basic: url("../assets/decoration/essovar_frame_basic.png") repeat-x;
 
   /*
   =================================
@@ -55,7 +55,7 @@
   =================================
   */
 
-  --size-xsmall: 1.5rem;
+  --size-xsmall: 1.75rem;
   --size-small: 2.5rem;
   --size-medium: 3.5rem;
   --size-big: 6rem;
@@ -77,6 +77,7 @@
   --padding-xbig: 2.25rem;
 
   --project-padding: var(--padding-big);
+  --project-margin: 0 var(--padding-big) var(--padding-xbig);
   --project-gap: var(--padding-medium);
   --img-gap: var(--padding-xsmall);
 
@@ -198,9 +199,9 @@
   list-style: none;
 }
 .topbar__link {
-  color: var(--c-accent-04);
+  color: var(--c-accent-01);
   text-underline-offset: var(--padding-xsmall);
-  text-decoration-color: var(--c-accent-03);
+  text-decoration-color: var(--c-accent-02);
 }
 
 .navigation {
@@ -247,6 +248,7 @@
 }
 
 .project {
+  margin: var(--project-margin);
   background-color: var(--bg-project);
   border: var(--b-main);
   border-radius: var(--corners-01);
@@ -305,6 +307,7 @@
   margin-bottom: var(--padding-small);
   font-size: var(--h3-size);
   color: var(--h3-color);
+  cursor: pointer;
 }
 .heading-3--dropdown::after {
   content: var(--dropdown-open);
@@ -421,9 +424,7 @@
 }
 
 .btn--caro {
-  min-width: var(--size-medium);
-  height: var(--size-small);
-  padding: var(--padding-xsmall) var(--padding-small);
+  padding: var(--padding-small) var(--padding-medium);
 }
 
 .btn--prev {
