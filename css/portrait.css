@@ -1,0 +1,53 @@
+/* General */
+@media (max-aspect-ratio: 1/1) {
+  :root {
+    font-size: 16px;
+    
+    --h1-size: 2.5rem;
+    --h2-size: 1.6rem;
+    --h3-size: 1.4rem;
+  }
+  .site-content {
+    grid-template: auto auto / 100%;
+    grid-template-areas:
+    "topbar"
+    "maincontent";
+  }
+  .side-decor {
+    display: none;
+  }
+
+  .about-me, .project {
+    .flower {
+      width: 125%;
+    }
+  }
+}
+
+
+/* Tablet Portrait */
+@media (max-width: 850px) and (max-height: 1350px) {
+  :root {
+    font-size: 16px;
+  }
+}
+
+
+/* Phone Portrait */
+@media (max-width: 420px) and (max-height: 930px) {
+  :root {
+    font-size: 15px;
+
+    --project-padding: var(--padding-medium);
+    --project-margin: 0 var(--padding-small) var(--padding-xbig);
+    --project-gap: var(--padding-small);
+  }
+
+  .line-group {
+    width: 100%;
+  }
+
+  .caro__nav {
+    justify-content: space-between;
+  }
+}
