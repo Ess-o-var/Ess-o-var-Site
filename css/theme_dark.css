@@ -1,5 +1,5 @@
 .dark-theme {
-  --bg-page: url("../assets/decoration/bg.png") fixed center/cover no-repeat;
+  --bg-page: url("../assets/decoration/bg.png") fixed top/contain no-repeat;
 
   --bg-topbar: #11141a;
   --bg-navigation: #1d1f24;

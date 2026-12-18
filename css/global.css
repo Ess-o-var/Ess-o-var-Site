@@ -392,6 +392,7 @@
   color: inherit;
   filter: drop-shadow(var(--shadow-02));
   transition: var(--speed-fast);
+
   touch-action: manipulation;
 }
 .btn:active {
@@ -418,6 +419,7 @@
   background: none;
   border: none;
   color: inherit;
+  touch-action: manipulation;
 }
 #nextImg {
   right: 0;
