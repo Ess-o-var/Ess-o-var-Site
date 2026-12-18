@@ -72,10 +72,12 @@ function showViewer(target) {
       break;
     }
   }
+  id("root").classList.add("no-scroll");
   id("viewer").classList.remove("hidden");
 }
 
 function hideViewer() {
+  id("root").classList.remove("no-scroll");
   id("viewerIndex").innerHTML = "";
   id("viewer").classList.add("hidden");
 }

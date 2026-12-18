@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html id="root" lang="en">
   <head>
     <!-- if you're reading this, hello :] -->
     <meta charset="UTF-8">
@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="./css/portrait.css">
     <link rel="icon" href="./assets/decoration/favicon.svg">
   </head>
-  <body id="documentBody" class="dark-theme">
+  <body class="dark-theme">
     <noscript>
       <style>
         .site-content {display: none;}
@@ -23,12 +23,16 @@
     </noscript>
 
     <div id="siteContent" class="site-content">
-      <div class="side-decor" aria-hidden="true"></div>
+      <div class="side-decor side-decor--left" aria-hidden="true"></div>
 
       <a href="#mainContent" class="skip-link">Skip to main content?</a>
 
+      <!-- Topbar -->
       <section class="topbar">
         <menu class="topbar__menu">
+          <li>
+            <a href="https://forms.gle/ijva9kuby8sunTjj8" target="_blank" class="link topbar__link">Contact</a>
+          </li>
           <li class="align-left">
             <a href="https://ko-fi.com/theessenceofvariety" target="_blank" class="link topbar__link">Donations</a>
           </li>
@@ -43,6 +47,7 @@
           <button id="navScrollRight" class="btn btn--scroll">→</button>
         </nav>
       </section>
+
       <!-- Image Viewer -->
       <div id="viewer" class="viewer hidden">
         <button id="prevImg" class="btn--viewer btn--prev">←</button>
@@ -51,6 +56,7 @@
         <div id="viewerIndex" class="viewer__index"></div>
         <button id="closeViewer" class="btn btn--x">⛌</button>
       </div>
+      
       <main id="mainContent" class="main-content">
         <!-- About Me Banner -->
         <article id="About" class="about-me">
@@ -59,7 +65,7 @@
 
           <h1 class="heading-1">The Essence of Variety</h1>
           <p class="text text--caption"><i>AKA Ess'ō'var / @ternary_7empest</i></p>
-          <ul class="list list--horizontal">
+          <ul class="list list--horizontal list--no-margin">
             <li>3D Artist</li>
             <li>Writer</li>
             <li>Illustrator</li>
@@ -80,16 +86,16 @@
           <h3 class="heading-3 heading-3--dropdown">Schedule & Availability</h3>
           <ul class="list">
             <li>Most active on <b class="markup">weekdays from 11 AM to 7 PM</b> (Pacific Standard Time), but it's very flexible.</li>
+            <li>Collaborations: <b class="open">Open</b></li>
+            <li>Job: <b class="open">Looking for work</b></li>
             <li>3D Art Commissions: <b class="closed">Closed</b></li>
             <li>Drawing Commissions: <b class="closed">Closed</b></li>
-            <li>Collaborations: <b class="closed">Closed</b></li>
-            <li>Job: <b class="open">Looking for employment</b></li>
           </ul>
           <hr class="divider">
           <h3 class="heading-3 heading-3--dropdown">Site Info</h3>
           <p class="text hidden">Here you'll find an assortment of my artworks, some finished, some not. Everything, including this site's code, was lovingly made from scratch by my two hands. To quickly navigate between sections, use the top bar links. Additionally, you can collapse sections that have an arrow after their name. Please enjoy.
             
-          <b class="markup">Note</b>: Apologies about the various lower quality images; in the interest of getting this site up in a timely manner (<i class="markup">and saving my sanity</i>), I didn't bother making proper renders. Additionally, more site polish & accessibility features will be added whenever I muster up the energy to!</p>
+          <b class="markup">Notes</b>:Apologies about the various lower quality images; in the interest of getting this site up in a timely manner (<i class="markup">and saving my sanity</i>), I didn't bother making proper renders. Additionally, more site polish, context / technical breakdowns & accessibility features will be added whenever I muster up the energy to!</p>
           <div class="frame frame--flipped frame--fancy" aria-hidden="true"></div>
         </article>
         <hr class="divider-patterned">
@@ -102,8 +108,8 @@
           <img alt="" src="./assets/decoration/essovar_flower1.png" class="flower flower--bottom-left">
         
           <h3 class="heading-3">Overview</h3>
-          <p class="text">In terms of experimentation, testing skill and symbolism, this was certainly one of the most fun and challenging projects I've made. It was for a 3D art Itch.io jam, based on the given theme: "Travel and Tourism". As a personal challenge, I decided to forbid any use of image textures— it forced me to get creative on how I wanted to approach the visual direction, as well as hone my procedural texture skills!
-            
+          <p class="text">In terms of experimentation, testing skill and symbolic self-expression, this was certainly one of the most fun and challenging projects I've made. It was for a 3D art Itch.io jam, based on the given theme: "Travel and Tourism". As a personal challenge, I decided to forbid any use of image textures. It forced me to get creative with the visual direction, as well as hone my procedural texturing skills!
+          
           Unfortunately, I did not finish it in time, as I got a bit too ambitious in the time I had... which was 10 days, haha. Regardless, I'm very pleased with what I did accomplish, especially with the self-imposed bottleneck.
           </p>
           <hr class="divider">
@@ -154,12 +160,6 @@
               </div>
             </div>
           </section>
-          <hr class="divider">
-          <h3 class="heading-3 heading-3--dropdown">Story</h3>
-          <p class="text hidden">To be written in full later :]
-
-            Inspired by tourist shop snow globes, dioramas and the saying "life is a journey". Each area represents a cruicial part of my life, the path flowing in a spiral. There's 20 different little characters I made using a base, all of which were intended to be travelling through the areas.
-          </p>
           <div class="frame frame--flipped frame--basic" aria-hidden="true"></div>
         </article>
 
@@ -191,22 +191,20 @@
               </div>
             </div>
 
-            <div class="art-group art-group--row">
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 09.png"></button>
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 10.png"></button>
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 11.png"></button>
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 12.png"></button>
+            <div class="art-group">
+              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Landscape 01.png"></button>
+              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Landscape 02.png"></button>
+              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Landscape 03.png"></button>
+              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Landscape 04.png"></button>
               </div>
 
               <div class="art-group art-group--row">
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 01.png"></button>
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 02.png"></button>
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 03.png"></button>
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 04.png"></button>
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 05.png"></button>
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 06.png"></button>
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 07.png"></button>
-              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Meshes 08.png"></button>
+              <button class="btn btn--art"><img class="artwork artwork--left" src="./assets/art/Forest Experiment/Forest Experiment - Foliage 01.png"></button>
+              <button class="btn btn--art"><img class="artwork artwork--left" src="./assets/art/Forest Experiment/Forest Experiment - Foliage 02.png"></button>
+              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Foliage 03.png"></button>
+              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Foliage 04.png"></button>
+              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Foliage 05.png"></button>
+              <button class="btn btn--art"><img class="artwork" src="./assets/art/Forest Experiment/Forest Experiment - Foliage 06.png"></button>
             </div>
           </section>
           <div class="frame frame--flipped frame--basic" aria-hidden="true"></div>
@@ -219,7 +217,7 @@
           <img alt="" src="./assets/decoration/essovar_flower3.png" class="flower flower--top-right">
 
           <h3 class="heading-3">Overview</h3>
-          <p class="text">Kind of blue to very blue scenes that feature water.</p>
+          <p class="text">Cool-toned scenes that feature water.</p>
           <hr class="divider">
           <h3 class="heading-3 heading-3--dropdown">Gallery</h3>
           <section class="project__imgs">
@@ -247,7 +245,7 @@
           <img alt="" src="./assets/decoration/essovar_flower3.png" class="flower flower--top-right">
 
           <h3 class="heading-3">Overview</h3>
-          <p class="text">A set largely inspired by the eerie, yet serene scenery I saw as a child during nighttime drives home.</p>
+          <p class="text">Largely inspired by the eerie, yet serene scenery I saw as a child during nighttime drives.</p>
           <hr class="divider">
           <h3 class="heading-3 heading-3--dropdown">Gallery</h3>
           <section class="project__imgs">
@@ -292,7 +290,7 @@
           <p class="text">thanks for visiting :]</p>
         </footer>
       </main>
-      <div class="side-decor" aria-hidden="true"></div>
+      <div class="side-decor side-decor--right" aria-hidden="true"></div>
     </div>
 
     <script src="./js/global.js"></script>

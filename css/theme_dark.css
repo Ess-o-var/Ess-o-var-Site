@@ -1,11 +1,11 @@
 .dark-theme {
-  --bg-page: url("../assets/decoration/bg.png") center/cover no-repeat;
+  --bg-page: url("../assets/decoration/bg.png") fixed center/cover no-repeat;
 
-  --bg-topbar: #14171d;
-  --bg-navigation: #22252b;
-  --bg-about-me: color-mix(var(--c-dark), transparent 55%);
+  --bg-topbar: #11141a;
+  --bg-navigation: #1d1f24;
+  --bg-about-me: color-mix(var(--c-dark-01), transparent 55%);
   --bg-project-title: #0b0c0f;
-  --bg-project: color-mix(var(--c-dark), transparent 30%);
+  --bg-project: color-mix(var(--c-dark-01), transparent 30%);
   --bg-btn-01: #000000b2;
   --bg-btn-02: #00000049;
 
